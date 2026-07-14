@@ -1,0 +1,14 @@
+@import url("https://googleapis.com");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Livvic", sans-serif;
+  background-color: #014e56;
+  color: #ffffff;
+  overflow-x: hidden;
+}
